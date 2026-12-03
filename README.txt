@@ -1,11 +1,8 @@
 ONLY PLATFORM — promotional website
 
-Preview locally:
-1. Open index.html in a browser.
-2. Use EN / RU at the top to switch language.
-3. Download button serves the included Windows installer (version 0.2.147).
+Public website: https://dmitlx.github.io/only-platform-website/
 
-The site is static HTML, CSS, and JavaScript. The deployment-ready copy is in dist/.
-The screenshots and numbers shown in the interface are illustrative synthetic data.
+The site is static HTML, CSS, and JavaScript. It includes EN/RU copy, product screenshots, and the Windows installer (version 0.2.147).
+All interface screenshots and figures are illustrative synthetic demo data.
 
-The website has not been published. Choose a hosting provider and domain before sharing a public link.
+To preview locally, open index.html in a browser.
