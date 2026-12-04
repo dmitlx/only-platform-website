@@ -1,1 +1,7 @@
-Only Workroom — public website`n`nPublished with GitHub Pages:`nhttps://dmitlx.github.io/only-platform-website/`n`nStatic bilingual website. Windows download: version 0.2.170.`nScreenshots use illustrative demo data.
+Only Workroom — public website
+
+Published with GitHub Pages:
+https://dmitlx.github.io/only-platform-website/
+
+Static bilingual website. Windows download: version 0.2.170.
+Screenshots use illustrative demo data.

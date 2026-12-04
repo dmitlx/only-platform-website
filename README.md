@@ -1,1 +1,6 @@
-# Only Workroom website`n`nPublic website: https://dmitlx.github.io/only-platform-website/`n`nStatic bilingual website for Only Workroom. Windows x64 download: version 0.2.170.`nScreenshots use illustrative demo data.
+# Only Workroom website
+
+Public website: https://dmitlx.github.io/only-platform-website/
+
+Static bilingual website for Only Workroom. Windows x64 download: version 0.2.170.
+Screenshots use illustrative demo data.
