@@ -5,7 +5,7 @@ const copy = {
     heroTitle: 'Run your agency<br />from one <span>workspace.</span>',
     heroText: 'Coordinate creator pages, chatter access, team goals, and income summaries without bouncing between disconnected tools.',
     downloadWindows: 'Download for Windows', exploreWorkflow: 'Explore the workflow',
-    releaseVersion: 'Windows x64 · Version 0.2.147', pilotNote: 'Free pilot available for small agencies',
+    releaseVersion: 'Windows x64 · Version 0.2.170', pilotNote: 'Free pilot available for small agencies',
     trustLine: 'Your pages. Your team. One clear operating view.', localWorkspace: 'LOCAL WORKSPACE',
     workspaceLabel: 'ILLUSTRATIVE PREVIEW', overviewTitle: 'Overview', syncedLabel: 'Preview data',
     pagesLabel: 'Pages', pagesSmall: 'Across platforms', teamLabel: 'Team', teamSmall: 'Chatter accounts',
@@ -29,10 +29,10 @@ const copy = {
     screensText: 'A focused desktop layout for agency owners and chatters, with the numbers and tools kept close at hand.',
     overviewCaption: 'Agency overview', sampleData: 'Sample workspace data', incomeCaption: 'Income &amp; statistics',
     downloadKicker: 'START WITH YOUR TEAM', downloadTitle: 'Bring the daily<br /><span>workflow together.</span>',
-    downloadText: 'Download ONLY PLATFORM for Windows and explore the workspace with your agency team.',
+    downloadText: 'Download Only Workroom for Windows and explore the workspace with your agency team.',
     requirements: 'Windows 10 or later · Internet connection required',
     notesTitle: 'A few useful notes',
-    notesText: "ONLY PLATFORM is an independent product and is not affiliated with or endorsed by OnlyFans or Fansly. Platform sign-in and security checks remain under each platform's control. Income summaries use available platform statistics; Fansly Wallet History transaction details are not imported by the summary sync. Cloud team features and remote OnlyFans sessions require separately configured services. Screenshots show synthetic demo data.",
+    notesText: "Only Workroom is an independent product and is not affiliated with or endorsed by OnlyFans or Fansly. Platform sign-in and security checks remain under each platform's control. Income summaries use available platform statistics; Fansly Wallet History transaction details are not imported by the summary sync. Cloud team features and remote OnlyFans sessions require separately configured services. Screenshots show synthetic demo data.",
     footerText: 'A Windows workspace for creator agency operations.', backTop: 'Back to top',
     languageLabel: 'Switch language'
   },
@@ -42,7 +42,7 @@ const copy = {
     heroTitle: 'Управляйте агентством<br />из одного <span>пространства.</span>',
     heroText: 'Координируйте страницы авторов, доступ чаттеров, командные цели и сводки доходов в одном приложении.',
     downloadWindows: 'Скачать для Windows', exploreWorkflow: 'Посмотреть процесс',
-    releaseVersion: 'Windows x64 · Версия 0.2.147', pilotNote: 'Бесплатный пилот для небольших агентств',
+    releaseVersion: 'Windows x64 · Версия 0.2.170', pilotNote: 'Бесплатный пилот для небольших агентств',
     trustLine: 'Ваши страницы. Ваша команда. Общая картина работы.', localWorkspace: 'ЛОКАЛЬНОЕ ПРОСТРАНСТВО',
     workspaceLabel: 'ПРИМЕР ИНТЕРФЕЙСА', overviewTitle: 'Обзор', syncedLabel: 'Демо-данные',
     pagesLabel: 'Страницы', pagesSmall: 'На разных платформах', teamLabel: 'Команда', teamSmall: 'Аккаунты чаттеров',
@@ -66,10 +66,10 @@ const copy = {
     screensText: 'Рабочий экран для владельцев агентств и чаттеров, где нужные цифры и инструменты всегда рядом.',
     overviewCaption: 'Обзор агентства', sampleData: 'Пример на демо-данных', incomeCaption: 'Доходы и статистика',
     downloadKicker: 'НАЧНИТЕ РАБОТАТЬ С КОМАНДОЙ', downloadTitle: 'Соберите ежедневную<br /><span>работу в одном месте.</span>',
-    downloadText: 'Скачайте ONLY PLATFORM для Windows и познакомьтесь с приложением вместе с командой.',
+    downloadText: 'Скачайте Only Workroom для Windows и познакомьтесь с приложением вместе с командой.',
     requirements: 'Windows 10 или новее · Требуется интернет',
     notesTitle: 'Полезно знать',
-    notesText: 'ONLY PLATFORM — независимый продукт, не связанный с OnlyFans или Fansly и не одобренный этими платформами. Вход и проверки безопасности контролируются самими платформами. Сводки доходов используют доступную статистику; синхронизация сводок не импортирует отдельные транзакции из Fansly Wallet History. Командные облачные функции и удалённые сессии OnlyFans требуют отдельной настройки сервисов. Скриншоты показывают синтетические демо-данные.',
+    notesText: 'Only Workroom — независимый продукт, не связанный с OnlyFans или Fansly и не одобренный этими платформами. Вход и проверки безопасности контролируются самими платформами. Сводки доходов используют доступную статистику; синхронизация сводок не импортирует отдельные транзакции из Fansly Wallet History. Командные облачные функции и удалённые сессии OnlyFans требуют отдельной настройки сервисов. Скриншоты показывают синтетические демо-данные.',
     footerText: 'Windows-пространство для работы агентств авторов.', backTop: 'Наверх',
     languageLabel: 'Сменить язык'
   }
@@ -89,13 +89,15 @@ const translate = (language) => {
     item.classList.toggle('selected', item.textContent === language.toUpperCase());
   });
   document.title = language === 'en'
-    ? 'ONLY PLATFORM — Agency workspace for creator teams'
-    : 'ONLY PLATFORM — Рабочее пространство агентства';
+    ? 'Only Workroom — Agency workspace for creator teams'
+    : 'Only Workroom — Рабочее пространство агентства';
   document.querySelector('meta[name="description"]').content = language === 'en'
-    ? 'ONLY PLATFORM is a Windows workspace for creator agencies coordinating pages, chatter access, team goals, and earnings.'
-    : 'ONLY PLATFORM — Windows-приложение для управления страницами, доступами чаттеров, целями команды и доходами агентства.';
+    ? 'Only Workroom is a Windows workspace for creator agencies coordinating pages, chatter access, team goals, and earnings.'
+    : 'Only Workroom — Windows-приложение для управления страницами, доступами чаттеров, целями команды и доходами агентства.';
 };
 
 toggle.addEventListener('click', () => translate(activeLanguage === 'en' ? 'ru' : 'en'));
 document.querySelector('#year').textContent = new Date().getFullYear();
 translate('en');
+
+

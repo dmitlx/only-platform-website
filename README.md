@@ -1,2 +1,1 @@
-# only-platform-website
-ONLY PLATFORM promotional website and Windows installer
+# Only Workroom website`n`nPublic website: https://dmitlx.github.io/only-platform-website/`n`nStatic bilingual website for Only Workroom. Windows x64 download: version 0.2.170.`nScreenshots use illustrative demo data.
