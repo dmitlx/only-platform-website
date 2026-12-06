@@ -4,7 +4,7 @@
   "pub_date": "2026-12-06T00:00:00Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/dmitlx/only-platform-website/main/downloads/Only-Workroom-Setup-0.2.177.exe",
+      "url": "https://raw.githubusercontent.com/dmitlx/only-platform-website/main/downloads/Only-Workroom-Setup-0.2.177-signed.exe",
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVTRYclZVanpaYXZ5MHB2ZXJScUlKdWs5UTdCem52cVNnMEdqQUE2bU9NZHc4dVVZaWpjQ1ppTzJCNmJHVUk1ckltMXRkenNLQlN3T1dPVXpuN0F2bS8yM3dScHZ6amdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY2ODQ2CWZpbGU6T25seSBXb3Jrcm9vbV8wLjIuMTc3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTc3Cmg3cW9WSkdndzFKaXpNMkRLOXFObU5DSENYYmNqbzRPMjFWYXBQaE9pOWJ1MTlVSHVJMU9zVHhGMVFMME53QStqTjN0YmxENit6d2hlaDZaVGdhbURnPT0K"
     }
   }
