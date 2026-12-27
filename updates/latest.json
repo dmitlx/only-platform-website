@@ -1,11 +1,11 @@
 {
-  "version": "0.2.177",
-  "notes": "Only Workroom 0.2.177: automatic signed Windows updates are now available.",
-  "pub_date": "2026-12-06T00:00:00Z",
+  "notes": "Updated visual design",
+  "pub_date": "2026-12-27T20:40:49Z",
+  "version": "0.2.178",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/dmitlx/only-platform-website/main/downloads/Only-Workroom-Setup-0.2.177-signed.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVTRYclZVanpaYXZ5MHB2ZXJScUlKdWs5UTdCem52cVNnMEdqQUE2bU9NZHc4dVVZaWpjQ1ppTzJCNmJHVUk1ckltMXRkenNLQlN3T1dPVXpuN0F2bS8yM3dScHZ6amdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY2ODQ2CWZpbGU6T25seSBXb3Jrcm9vbV8wLjIuMTc3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTc3Cmg3cW9WSkdndzFKaXpNMkRLOXFObU5DSENYYmNqbzRPMjFWYXBQaE9pOWJ1MTlVSHVJMU9zVHhGMVFMME53QStqTjN0YmxENit6d2hlaDZaVGdhbURnPT0K"
+      "url": "https://raw.githubusercontent.com/dmitlx/only-platform-website/main/downloads/Only-Workroom-Setup-0.2.178.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVTRYclZVanpaYXJ1UnhTSk5mWk9MaUVzY1ZUcE12a1dnUW9OaUVOdHR3cWxCT2cwbDB4ZUNFbW81TGUvY21tUnk5WE52a1RibkpvcVFBU1FHUVRPMFp2TVUrdXd3MHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDAzOTM5CWZpbGU6T25seSBXb3Jrcm9vbV8wLjIuMTc4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTc4CkEreEhwSkZhWnUyTkZ5Ny8yY1FIak1aNXpmMVEzeGV0R3Ixbk5DWnR3MDZ1VmVnYUdMa2dnL0hUcEVWR3k5R2NzdG5ycmw0ZjdjVE54MWwzL3pYekJRPT0K"
     }
   }
 }
